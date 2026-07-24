@@ -105,71 +105,16 @@ export default function Contact() {
                 Scan kode di bawah untuk membagikan tautan landing page resmi {site.title}.
               </p>
 
-              {/* Styled SVG QR Code */}
+              {/* QR Code Image */}
               <div className="p-4 bg-white rounded-2xl shadow-xl shadow-black/40 border border-slate-200">
-                <svg
-                  width="140"
-                  height="140"
-                  viewBox="0 0 29 29"
-                  className="text-[#0D2B45]"
-                  fill="currentColor"
-                >
-                  {/* Outer Frame & Alignment Blocks */}
-                  <rect x="0" y="0" width="7" height="7" />
-                  <rect x="1" y="1" width="5" height="5" fill="white" />
-                  <rect x="2" y="2" width="3" height="3" />
-
-                  <rect x="22" y="0" width="7" height="7" />
-                  <rect x="23" y="1" width="5" height="5" fill="white" />
-                  <rect x="24" y="2" width="3" height="3" />
-
-                  <rect x="0" y="22" width="7" height="7" />
-                  <rect x="1" y="23" width="5" height="5" fill="white" />
-                  <rect x="2" y="24" width="3" height="3" />
-
-                  {/* Aesthetic QR Data blocks */}
-                  <rect x="9" y="0" width="2" height="2" />
-                  <rect x="13" y="1" width="1" height="3" />
-                  <rect x="15" y="0" width="3" height="1" />
-                  <rect x="19" y="1" width="1" height="2" />
-
-                  <rect x="9" y="4" width="3" height="1" />
-                  <rect x="14" y="4" width="2" height="2" />
-                  <rect x="18" y="5" width="2" height="1" />
-
-                  <rect x="0" y="9" width="3" height="1" />
-                  <rect x="4" y="8" width="1" height="3" />
-                  <rect x="7" y="9" width="2" height="2" />
-                  <rect x="10" y="8" width="4" height="1" />
-                  <rect x="16" y="9" width="2" height="3" />
-                  <rect x="19" y="8" width="1" height="2" />
-                  <rect x="22" y="9" width="3" height="1" />
-                  <rect x="26" y="8" width="2" height="3" />
-
-                  <rect x="1" y="13" width="2" height="2" />
-                  <rect x="5" y="12" width="3" height="1" />
-                  <rect x="9" y="13" width="2" height="3" />
-                  <rect x="13" y="12" width="2" height="2" />
-                  <rect x="17" y="13" width="1" height="1" />
-                  <rect x="20" y="13" width="4" height="2" />
-
-                  <rect x="0" y="17" width="2" height="1" />
-                  <rect x="3" y="16" width="3" height="2" />
-                  <rect x="7" y="18" width="1" height="3" />
-                  <rect x="10" y="17" width="2" height="1" />
-                  <rect x="14" y="16" width="1" height="3" />
-                  <rect x="17" y="17" width="3" height="1" />
-                  <rect x="22" y="16" width="2" height="3" />
-                  <rect x="25" y="17" width="3" height="1" />
-
-                  <rect x="9" y="22" width="1" height="3" />
-                  <rect x="11" y="24" width="3" height="1" />
-                  <rect x="16" y="22" width="4" height="2" />
-                  <rect x="15" y="25" width="2" height="3" />
-                  <rect x="18" y="26" width="3" height="1" />
-                  <rect x="22" y="24" width="2" height="2" />
-                  <rect x="26" y="23" width="2" height="4" />
-                </svg>
+                <Image
+                  src={site.contact.qrCodeUrl}
+                  alt="QR Code Website"
+                  width={160}
+                  height={160}
+                  unoptimized
+                  className="object-contain"
+                />
               </div>
             </motion.div>
           </div>

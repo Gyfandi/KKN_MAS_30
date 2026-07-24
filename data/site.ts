@@ -13,6 +13,6 @@ export const site = {
     instagramLabel: "@pujonkidul_30",
     email: "Kknmasmalang@gmail.com",
     phone: "+6285888046719",
-    qrCodeUrl: "/assets/qr-code.png",
+    qrCodeUrl: "/assets/qr/qr-code.png",
   },
 };
