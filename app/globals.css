@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --background: #071927;
+  --foreground: #f8fafc;
+}
+
+@theme {
+  --font-sans: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary-navy: #0D2B45;
+  --color-dark-green: #1E4D2B;
+  --color-green: #6AA84F;
+  --color-gold: #D79C16;
+  --color-cream: #F5E7C3;
+  --color-bg-dark: #071927;
+  --color-bg-card: rgba(13, 43, 69, 0.4);
+  --color-border-card: rgba(245, 231, 195, 0.1);
+}
+
+/* Custom global styles */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Glassmorphism helpers */
+.glassmorphism {
+  background: rgba(13, 43, 69, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(245, 231, 195, 0.1);
+}
+
+.glassmorphism-light {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Leaflet Override */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background: #071927 !important;
+  font-family: var(--font-sans) !important;
+}
+
+.leaflet-popup-content-wrapper {
+  background: rgba(13, 43, 69, 0.9) !important;
+  color: #f8fafc !important;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(245, 231, 195, 0.2);
+  border-radius: 12px !important;
+}
+
+.leaflet-popup-tip {
+  background: rgba(13, 43, 69, 0.9) !important;
+}
+
+/* Swiper custom overrides */
+.swiper-pagination-bullet {
+  background: rgba(245, 231, 195, 0.3) !important;
+  opacity: 1 !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #D79C16 !important;
+  width: 24px !important;
+  border-radius: 4px !important;
+  transition: all 0.3s ease !important;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #D79C16 !important;
+}
+
+/* Custom glow effect */
+.glow-gold {
+  box-shadow: 0 0 25px rgba(215, 156, 22, 0.15);
+}
+
+.glow-green {
+  box-shadow: 0 0 25px rgba(106, 168, 79, 0.15);
+}
