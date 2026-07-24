@@ -11,7 +11,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-bg-dark pt-20"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-bg-dark pt-20 pb-24 md:pb-32"
     >
       {/* Background Image with Premium Gradient Overlays */}
       <div className="absolute inset-0 z-0">
@@ -112,7 +112,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1, duration: 1 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 cursor-pointer"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden md:flex flex-col items-center gap-2 cursor-pointer"
       >
         <Link href="#team" className="flex flex-col items-center text-xs text-cream/50 hover:text-gold transition-colors duration-300">
           <span className="uppercase tracking-widest font-semibold text-[10px] mb-1">Scroll Down</span>
